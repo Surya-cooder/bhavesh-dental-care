@@ -2565,3 +2565,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .wa-float { display: none; }
   .mobile-bottom-bar { display: grid; }
 }
+.treatment-item__action { white-space: nowrap; }
+.treatment-item__action svg { width: 15px !important; height: 15px !important; flex-shrink: 0; }
+.service-card__link svg { width: 15px !important; height: 15px !important; flex-shrink: 0; }
+.mobile-drawer__close svg, .modal__close svg { width: 20px !important; height: 20px !important; flex-shrink: 0; }
