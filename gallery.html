@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic &amp; Smile Gallery | Bhavesh Dental Care &amp; Implant Centre</title>
+  <meta name="description" content="Explore our modern dental clinic spaces, implant technology, orthodontic aligners, cosmetic smiles, and pediatric dental care visuals at Bhavesh Dental Care &amp; Implant Centre, Varanasi.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b63ce'/%3E%3Cpath d='M32 16c-6-4.5-14-4.5-17.5 1.5-3.5 6-2 15.5 1 23 2 5 3.5 11 7 11 3.2 0 3.5-7 5.2-11.5 1-2.5 6.6-2.5 7.6 0C37 44.5 37.3 51.5 40.5 51.5c3.5 0 5-6 7-11 3-7.5 4.5-17 1-23C45 11.5 37 11.5 32 16Z' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Gallery</span>
+        </nav>
+        <h1>Clinic &amp; <span class="text-primary">Treatment Gallery</span></h1>
+        <p>A visual look at our hygiene standards, modern dental equipment, cosmetic smile care, and patient-focused clinical specialties.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-filters" role="group" aria-label="Filter gallery">
+          <button type="button" class="chip-btn is-active" data-gallery-filter="all">All</button>
+          <button type="button" class="chip-btn" data-gallery-filter="clinic">Clinic &amp; Hygiene</button>
+          <button type="button" class="chip-btn" data-gallery-filter="implants">Implants</button>
+          <button type="button" class="chip-btn" data-gallery-filter="cosmetic">Cosmetic &amp; Ortho</button>
+          <button type="button" class="chip-btn" data-gallery-filter="pediatric">Pediatric Care</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal" data-gallery-cat="clinic">
+            <img src="assets/images/dr-brijesh-singh.jpg" alt="Dr. Brijesh Kumar Singh at Bhavesh Dental Care & Implant Centre" style="object-position:center top;">
+            <div class="gallery-item__overlay">
+              <span>Clinic &amp; Team</span>
+              <strong>Dr. Brijesh Kumar Singh — Dental Surgeon</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-gallery-cat="clinic">
+            <img src="assets/images/clinic-interior.jpg" alt="Modern dental clinic reception lounge and interior">
+            <div class="gallery-item__overlay">
+              <span>Clinic &amp; Hygiene</span>
+              <strong>Modern Reception &amp; Lounge</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-gallery-cat="implants">
+            <img src="assets/images/implant-3d.jpg" alt="Precision dental implant crown and titanium core">
+            <div class="gallery-item__overlay">
+              <span>Implants</span>
+              <strong>Precision Titanium Dental Implants</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-gallery-cat="cosmetic">
+            <img src="assets/images/service-aligners.jpg" alt="Clear orthodontic aligners beside glossy dental arch">
+            <div class="gallery-item__overlay">
+              <span>Cosmetic &amp; Ortho</span>
+              <strong>Clear Aligners &amp; Orthodontics</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-gallery-cat="cosmetic">
+            <img src="assets/images/service-whitening.jpg" alt="Natural radiant white smile after teeth whitening">
+            <div class="gallery-item__overlay">
+              <span>Cosmetic &amp; Ortho</span>
+              <strong>Teeth Whitening &amp; Smile Design</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-gallery-cat="pediatric">
+            <img src="assets/images/service-pediatric.jpg" alt="Child smiling happily in modern pediatric dental chair">
+            <div class="gallery-item__overlay">
+              <span>Pediatric Care</span>
+              <strong>Gentle Kids Dentistry</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-gallery-cat="clinic">
+            <img src="assets/images/hero-smile.jpg" alt="Smiling patient receiving gentle dental mirror examination">
+            <div class="gallery-item__overlay">
+              <span>Clinic &amp; Hygiene</span>
+              <strong>Comfortable Patient Consultations</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Real Clinic Videos</span>
+            <h2>Clinical Procedure Highlights</h2>
+            <p>See our real Pandeypur operatory and dental implant procedures on our interactive Virtual Tour page.</p>
+          </div>
+          <a href="virtual-tour.html" class="btn btn--primary">Open 360° Tour &amp; Videos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="modal__box">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close preview">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal__media">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="modal__caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
